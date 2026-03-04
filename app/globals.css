@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0E0E0F;
+  --foreground: #F7F4EF;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-nova-bg: #0E0E0F;
+  --color-nova-light: #F7F4EF;
+  --color-nova-gold: #E8A44A;
+  --color-nova-text: #1A1A1A;
+  --color-nova-muted: #6B6B6B;
+  --font-display: var(--font-bebas);
+  --font-body: var(--font-dm-sans);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body), system-ui, sans-serif;
+}
+
+@keyframes radial-pulse {
+  0%, 100% { opacity: 0.4; transform: scale(1); }
+  50% { opacity: 0.7; transform: scale(1.08); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+
+@keyframes aura-glow {
+  0%, 100% { box-shadow: 0 0 24px 6px rgba(232, 164, 74, 0.35); }
+  50% { box-shadow: 0 0 40px 12px rgba(232, 164, 74, 0.6); }
+}
+
+.animate-radial-pulse {
+  animation: radial-pulse 6s ease-in-out infinite;
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+.animate-aura-glow {
+  animation: aura-glow 3s ease-in-out infinite;
+}
+
+/* Pixel-art image rendering */
+.pixel-art {
+  image-rendering: pixelated;
+  image-rendering: -moz-crisp-edges;
+}
